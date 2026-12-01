@@ -2,6 +2,9 @@
 
 > A hands-on homelab architecture concept combining scheduled DevSecOps telemetry review, Homelab LLM Wiki knowledge-base updates, RAG-assisted analysis, long-term case memory, and an evaluation quality gate.
 
+Edit: v2 updated architecture. Now using harness engineering based on Pi sdk instead of n8n.
+![Alt text description](./docs/pi_devsecops_harness_architecture_dark.png)
+
 This repository is intended as a **portfolio-style architecture and implementation note**, not a turnkey open-source product. It explains the architecture, selected decisions, and representative sanitized snippets behind a Daily DevSecOps workflow built with n8n, observability telemetry, a Markdown knowledge base, source-configuration import/update flows, vector search, and LLM-based evaluation.
 
 ## What this is
